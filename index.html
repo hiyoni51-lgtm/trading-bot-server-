@@ -1,1 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PipLord Trading Bot</title>
+<style>
+body {
+  background:#101114;
+  color:white;
+  font-family:Arial;
+  padding:20px;
+}
+h1 {color:#d6aa42;text-align:center}
+.card {
+  background:#202127;
+  padding:18px;
+  margin:15px 0;
+  border-radius:12px;
+}
+button {
+  width:100%;
+  padding:16px;
+  margin:8px 0;
+  border:0;
+  border-radius:8px;
+  font-size:17px;
+  font-weight:bold;
+}
+.start {background:#18a566;color:white}
+.stop {background:#d94141;color:white}
+</style>
+</head>
+<body>
 
+<h1>PipLord</h1>
+
+<div class="card">
+<h3>BOT STATUS</h3>
+<h2 id="status">STOPPED</h2>
+<button class="start" onclick="startBot()">START BOT</button>
+<button class="stop" onclick="stopBot()">STOP BOT</button>
+</div>
+
+<div class="card">
+<h3>ACCOUNT INFORMATION</h3>
+<p>Balance: $0.00</p>
+<p>Equity: $0.00</p>
+<p>Profit/Loss: $0.00</p>
+</div>
+
+<div class="card">
+<h3>TRADING POSITIONS</h3>
+<p>No open trades</p>
+</div>
+
+<script>
+function startBot(){
+ document.getElementById("status").innerText="DEMO STARTED";
+}
+function stopBot(){
+ document.getElementById("status").innerText="STOPPED";
+}
+</script>
+
+</body>
+</html>
